@@ -1,0 +1,4 @@
+name: BridgeDev
+version: '1.0-SNAPSHOT'
+main: me.monesh.bridgeDev.BridgeDev
+api-version: '1.21'
